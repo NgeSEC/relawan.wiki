@@ -6,3 +6,7 @@ Maka dari itu pastikan di konfigurasi ```php.ini```, uncomment (dengan cara meng
 kemudian pada command prompt, jalankan perintah berikut:
 
 ```php ./vendor/phpunit/phpunit/phpunit```
+
+Tips
+
+1. Pastikan Composer Update dan Migrate sudah di jalankan
