@@ -9,4 +9,4 @@ kemudian pada command prompt, jalankan perintah berikut:
 
 Tips
 
-1. Pastikan ```composer update``` dan ```php artisan migrate``` sudah di jalankan
+1. Pastikan ```composer update``` dan ```php artisan migrate``` sudah dijalankan
