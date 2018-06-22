@@ -19,5 +19,14 @@ maka proses fork sudah selesai. Untuk melakukan verifikasi, silahkan kunjungi ak
 
 Sebagai catatan, ketika baru melakukan Fork, maka repository Relawan baru tersedia pada akun github anda saja. File-file yang ada pada repository tersebut belum tersedia pada komputer/laptop.
 
-## Sinkronisasi Fork
-[TODO]
+## Langkah Update Fork Relawan
+1. git pull --rebase upstream master
+2. jika ada conflict:
+   1. benerin file yang conflict
+   1. git add nama_file_conflict
+   1. git rebase --continue
+   1. jika masih nemu conflict:
+       1. ulangi 2.i sampai 2.iii 
+       1. hingga tidak ada error conflict
+3. pastikan kodingan jalan
+4. git push origin ```branch-yang-di-PR-biasanya-master``` -f
