@@ -1,7 +1,7 @@
 ## Gambaran Umum Cara Kerja
 Pengembangan aplikasi Relawan menggunakan metode _fork flow_, yang secara umum alur kerjanya adalah sebagai berikut:
 
-1. [Fork](cara-fork-repository-relawan) repository Relawan
+1. [Fork](#cara-fork-repository-relawan) repository Relawan
 2. [Clone](Cara-Clone-Repository-Relawan) repository hasil fork
 3. [Tambahkan Upstream](Cara-Menambahkan-Upstream-ke-Repository-Relawan) pada repository Relawan yang ada di lokal
 3. Coding (tambah fitur, perbaiki bug, dll)
