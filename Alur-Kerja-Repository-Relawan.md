@@ -2,8 +2,8 @@
 Pengembangan aplikasi Relawan menggunakan metode _fork flow_, yang secara umum alur kerjanya adalah sebagai berikut:
 
 1. [Fork](#cara-fork-repository-relawan) repository Relawan
-2. [Clone](Cara-Clone-Repository-Relawan) repository hasil fork
-3. [Tambahkan Upstream](Cara-Menambahkan-Upstream-ke-Repository-Relawan) pada repository Relawan yang ada di lokal
+2. [Clone](#cara-clone-repository-relawan) repository hasil fork
+3. [Tambahkan Upstream](#cara-menambahkan-upstream-ke-repository-relawan) pada repository Relawan yang ada di lokal
 3. Coding (tambah fitur, perbaiki bug, dll)
 4. Commit untuk setiap perubahan atomik kemudian push di repo hasil fork
 5. Pastikan tidak ada yang error, lakukan Pull Request dari repo hasil fork ke repo ngesec/relawan
@@ -33,6 +33,7 @@ maka proses fork sudah selesai. Untuk melakukan verifikasi, silahkan kunjungi ak
 
 Sebagai catatan, ketika baru melakukan Fork, maka repository Relawan baru tersedia pada akun github anda saja. File-file yang ada pada repository tersebut belum tersedia pada komputer/laptop.
 
+repository hasil Fork ini (https://github.com/XXXX/relawan) juga sering disebut **_origin_**
 ***
 ### Cara Clone Repository Relawan
 pada terminal (Linux/Mac) atau git bash (Windows), lakukan perintah berikut:
@@ -45,7 +46,7 @@ dimana xxxxx adalah username akun github anda.
 
 ### Cara Menambahkan Upstream ke Repository Relawan
 ```git remote add upstream https://github.com/NgeSEC/relawan.git```
-
+> yang dimaksud dengan _**upstream**_ adalah repository NgeSEC/Relawan
 
 ***
 
