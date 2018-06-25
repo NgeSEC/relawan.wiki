@@ -7,7 +7,7 @@ untuk melakukan testing di local terhadap pull request:
 5. pada terminal, jalankan:
    >1.  ```php artisan migrate``` apabila ada perubahan pada model
    >1. ```npm run dev``` untuk mengkompile ulang asset 
-   >1. ```composer update``` apabila di file composer.json ada perubahan
+   >1. ```composer install``` apabila di file composer.json ada perubahan
 6. jalankan unit test sesuai pada [Wiki](Cara-Menjalankan-Unit-Test)
 7. ```php artisan serve``` untuk menjalankan aplikasi laravel
 8. Buka web browser dengan alamat http://127.0.0.1:8000 
